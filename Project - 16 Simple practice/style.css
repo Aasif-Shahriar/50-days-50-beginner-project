@@ -1,0 +1,2169 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+:root{
+    --text-color: hsl(45, 100%, 52%);
+    --footer-bg: hsl(170, 100%, 23%);
+    --nav-bg: hsl(170, 90%, 34%);
+    -section-bg: hsl(170, 100%, 28%);
+    --white-color: #fff;
+}
+    body{
+        background: hsl(0, 0%, 100%)
+    }
+    .full-site{
+        max-width: 100%;
+        height: 100vh;
+        margin: auto;
+    }
+    .topbar{
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100px;
+        background: hsl(170, 90%, 34%);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 2rem;
+        box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    }
+    .logo h1{
+        color: var(--text-color);
+    }
+    .topbar-items ul {
+        display: flex;
+        gap: 3rem;
+        color: whitesmoke;
+    }
+    .topbar-items ul li{
+        list-style: none;
+        cursor: pointer;
+        font-size: 1.15rem;
+        font-weight: 500;
+        transition: 0.4s;
+    }
+    .topbar-items ul li:hover{
+        color: yellow;
+        transform: scale(1.1);
+    }
+    .login-btn button{
+        font-size: 1.15rem;
+        background: none;
+        border: none;
+        outline: none;
+        color: yellow;
+        border: 2px solid yellow;
+        padding: 0.75rem 2rem;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: .4s;
+        box-shadow: 1px 2px 13px 0px rgba(0,0,0,0.2); 
+        font-weight: 500;
+        margin-right: 1rem;
+    }
+    .login-btn button:hover{
+        transform: translateY(-5px);
+    }
+    .menu-btn{
+        display: none;
+    }
+/* ----------Sidebar-------------------- */
+    .sidebar{
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: 300px;
+        height: 100vh;
+        background: transparent;
+        backdrop-filter: blur(10px);
+        box-shadow: -10px 0 10px rgba(0,0,0,0.1);
+        z-index: 1;
+        padding: 0 2rem;
+        display: none;
+    }
+    .sidebar-items ul {
+        display: flex;
+        flex-direction: column;
+        gap: 3rem;
+        color: whitesmoke;
+        margin-top: 5rem;
+    }
+    .sidebar-items ul li{
+        list-style: none;
+        cursor: pointer;
+        font-size: 1.5rem;
+        font-weight: 500;
+        transition: 0.4s;
+    }
+    .sidebar-items ul li:hover{
+        color: yellow;
+    }
+    .side-btn{
+        margin-top: 3rem;
+    }
+    .side-btn button{
+        font-size: 1.15rem;
+        background: none;
+        border: none;
+        outline: none;
+        color: yellow;
+        border: 3px solid yellow;
+        padding: 0.75rem 2rem;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: .4s;
+        box-shadow: 1px 2px 13px 0px rgba(0,0,0,0.2); 
+        font-weight: 500;
+    }
+    .side-btn button:hover{
+        transform: translateY(-5px);
+    }
+    /* -----------Banner---------- */
+    .banner{
+        min-height: 100vh;
+        display: flex;
+        justify-content: space-between;
+        gap: 2rem;
+        background: hsl(170, 100%, 28%);
+        padding: 8rem 1rem 1rem;
+    }
+    .banner-img{
+        max-width: 50%;
+        height: 50%;
+    }
+    .banner-img img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    .personal-details{
+        width: 50%;
+    }
+    .personal-details h1{
+        text-align: center;
+        margin-top: 5rem;
+        font-size: 3rem;
+        color: var(--white-color);
+        font-weight: 400;
+    }
+    .personal-details span{
+        color: var(--text-color);
+        font-size: 3.5rem;
+        font-weight: 600;
+    }
+    .personal-details h3{
+        text-align: right;
+        margin-top: 2rem;
+        margin-right: 6rem;
+    }
+    .personal-details p {
+        color: rgba(255, 255, 255, .5);
+        text-align: left;
+        margin-top: 2rem;
+        line-height: 1.5rem;
+        letter-spacing: 1px;
+        font-weight: 500;
+        font-size: 14px;
+    }
+/* -----------------Project Card------------------ */
+    .project-cards{
+        background: var(--footer-bg);
+        padding: 1rem 0 3rem;
+        min-height: 100vh;
+    }
+    .project-cards h1{
+        text-align: center;
+        font-size: 3rem;
+        color: yellow;
+        margin: 3rem 0;
+    }
+    .projects{
+        height: 100%;
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+    .project{
+        height: 550px;
+        width: 25%;
+        background: var(--nav-bg);
+        border-radius: 15px;
+        box-shadow: 0 0 15px rgba(0,0,0,0.2);
+        transition: all 0.5s ease-in-out;
+    }
+    .project:hover{
+        transform: scale(1.1);
+    }
+    .project h3{
+        text-align: center;
+        height: 10%;
+        line-height: 50px;
+        color: var(--text-color);
+    }
+    .project img{
+        width: 100%;
+        height: 40%;
+        object-fit: fill;
+    }
+    .project span {
+        font-size: 0.75em;
+        color: hsl(100, 100%, 52%);
+        text-transform: uppercase;
+        font-weight: 500;
+        margin: 1rem 0;
+        padding: 0 5px;
+        display: block;
+        letter-spacing: 1px;
+    }
+    .project p{
+        color: rgba(255,255,255,0.6);
+        padding: 0 0.5rem;
+        margin-bottom: 5rem;
+        font-size: 14px;
+        line-height: 24px;
+        letter-spacing: 1px;
+    }
+    .project a{
+        text-decoration: none;
+        padding: 10px 20px 10px 10px;
+        margin: 10px 20px;
+        border-radius: 5px;
+        letter-spacing: 1px;
+        color: yellow;
+        border: 2px solid yellow;
+        letter-spacing: 2px;
+        transition: .4s;
+    }
+    .projects a:hover{
+        box-shadow: 0 0 10px yellow;
+    }
+/* ---------------Services Section--------------- */
+    .services{
+        min-height: 100vh;
+        background: var(--nav-bg);
+    }
+    .services h1{
+        text-align: center;
+        font-size: 3rem;
+        color: yellow;
+        padding: 3rem 0;
+    }
+    .web-development{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        gap: 3.5rem;
+        margin: 3rem auto;
+        align-items: center;
+        padding: 0 1rem;
+    }
+    .service{
+        width: 100%;
+        height: 180px;
+        background: var(--nav-bg);
+        border-radius: 4px;
+        box-shadow: 0 0 20px rgba(0,0,0,0.2);
+        padding: 1rem;
+        text-align: center;
+    }
+    .service h3{
+        color: var(--text-color);
+        text-decoration: underline;
+        letter-spacing: 1px;
+    }
+    .service p{
+        margin: .5rem 0 1.5rem 0;
+        color: rgba(255, 255, 255, 1);
+        letter-spacing: 1px;
+        text-align: left;
+    }
+    .service a{
+        text-decoration: none;
+        color: var(--white-color);
+        border: 2px solid rgba(255, 255, 255, .5);
+        font-size: 12px;
+        letter-spacing: 3px;
+        padding: 8px 24px;
+        transition: all .4s ease-in;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+        border-radius: 5px;
+    }
+    .service a:hover{
+        background: var(--white-color);
+        color: black;
+    }
+    /* -------------footer------------ */
+    footer{
+        height: 100px;
+        background: var(--footer-bg);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 3rem;
+    }
+    .footer-logo{
+        display: flex;
+        align-items: center;
+    }
+    .bottom-logo{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 0.5rem;
+    }
+    .footer-logo img{
+        height: 40px;
+        width: 40px;
+        border-radius: 50%;
+    }
+    .footer-logo h3{
+        color: var(--white-color);
+    }
+    .footer-logo p{
+        color: var(--white-color);
+        margin-left: 3rem;
+    }
+    .social-icon a{
+        border: 1px solid var(--text-color);
+        padding: 10px 8px;
+        margin-right: 5px;
+        transition: all .4s ease;
+    }
+    .social-icon i{
+        color: var(--text-color);
+        font-size: 1.5rem;
+        line-height: 1.5rem;
+        margin-top: 5px;
+        transform: translateY(5px);
+    }
+    .social-icon a:hover{
+        box-shadow: 0 0 10px var(--text-color);
+    }
+
+    /* -----------Media Queries----------- */
+
+    /*-----------------------Extra Large Devices----------------- */
+@media screen and (max-width: 2560px){
+        .topbar{
+            height: 150px;
+            padding: 0 3rem;
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+        }
+        .logo h1{
+            font-size: 2rem;
+        }
+        .topbar-items ul {
+            gap: 6rem;
+        }
+        .topbar-items ul li{
+            font-size: 1.5rem;
+        }
+        .login-btn button{
+            font-size: 1.5rem;
+            padding: 0.85rem 2.5rem;
+            border-radius: 6px;
+        }
+        /* -----------Banner---------- */
+        .banner{
+            gap: 3rem;
+            padding: 12rem 1rem 1rem;
+        }
+        .personal-details h1{
+            margin-top: 4rem;
+            font-size: 4.5rem;
+        }
+        .personal-details span{
+            font-size: 6rem;
+        }
+        .personal-details h3{
+            text-align: right;
+            margin-top: 2rem;
+            margin-right: 6rem;
+            font-size: 2rem;
+        }
+        .personal-details p {
+            line-height: 2.25rem;
+            letter-spacing: 1px;
+            font-size: 20px;
+        }
+/* -----------------Project Card------------------ */
+        .project-cards{
+            padding: 1rem 0 4rem;
+        }
+        .project-cards h1{
+            font-size: 5rem;
+            margin: 4rem 0;
+        }
+        .project{
+            height: 750px;
+            border-radius: 17px;
+        }
+        .project h3{
+            height: 15%;
+            line-height: 120px;
+            font-size: 2rem;
+        }
+        .project img{
+            height: 45%;
+        }
+        .project span {
+            font-size: 1.15rem;
+            letter-spacing: 2px;
+            padding: 0 1rem;
+        }
+        .project p{
+            padding: 0 1rem;
+            margin-bottom: 4rem;
+            font-size: 20px;
+            line-height: 34px;
+            letter-spacing: 1.5px;
+        }
+        .project a{
+            padding: 15px 30px 15px 15px;
+            margin: 10px 20px;
+            border-radius: 7px;
+            letter-spacing: 3px;
+            font-size: 1.25rem;
+        }
+/* ---------------Services Section--------------- */
+        .services h1{
+            font-size: 5rem;
+            padding: 2.5rem 0;
+        }
+        .web-development{
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            grid-template-rows: 1fr 1fr 1fr;
+            margin: auto;
+            padding: 5rem 5.5rem;
+            gap: 3.5rem;
+        }
+        .service{
+            height: 220px;
+            border-radius: 6px;
+            box-shadow: -10px 0 20px rgba(0,0,0,0.2);
+            padding: 2rem;
+        }
+        .service h3{
+            letter-spacing: 2px;
+            font-size: 2rem;
+        }
+        .service p{
+            margin: 0.5rem 0 1.5rem 0;
+            color: rgba(255, 255, 255, .8);
+            letter-spacing: 1px;
+            font-size: 1.5rem;
+        }
+        .service a{
+            font-size: 18px;
+            letter-spacing: 4px;
+            padding: 13px 40px;
+            transition: all .4s ease-in;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+            border-radius: 7px;
+        }
+/* ----------------Foooter--------------- */
+        footer{
+            height: 130px;
+            padding: 0 4rem;
+        }
+        .bottom-logo{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .footer-logo img{
+            height: 50px;
+            width: 50px;
+        }
+        .footer-logo h3{
+            font-size: 1.5rem;
+        }
+        .footer-logo p{
+            font-size: 1.25rem;
+        }
+        .social-icon a{
+            padding: 18px 12px;
+            margin-right: 5px;
+        }
+        .social-icon i{
+            font-size: 1.75rem;
+            line-height: 1.75rem;
+        }
+
+    }
+@media screen and (min-width: 1920px) {
+    .topbar{
+        height: 140px;
+        padding: 0 2.75rem;
+    }
+    .logo h1{
+        font-size: 2rem;
+    }
+    .topbar-items ul {
+        gap: 5rem;
+    }
+    .topbar-items ul li{
+        font-size: 1.25rem;
+    }
+    .login-btn button{
+        font-size: 1.25rem;
+        padding: 0.75rem 2rem;
+    }
+    /* -----------Banner---------- */
+    .banner{
+        gap: 2.75rem;
+        padding: 11rem 1rem 1rem;
+    }
+    .personal-details h1{
+        margin-top: 3rem;
+        font-size: 3.75rem;
+    }
+    .personal-details span{
+        font-size: 4.5rem;
+    }
+    .personal-details h3{
+        font-size: 1.75rem;
+    }
+    .personal-details p {
+        line-height: 2rem;
+        font-size: 18px;
+    }
+/* -----------------Project Card------------------ */
+    .project-cards{
+        padding: 1rem 0 4rem;
+    }
+    .project-cards h1{
+        font-size: 4.5rem;
+        margin: 4rem 0;
+    }
+    .project{
+        height: 680px;
+        border-radius: 15px;
+    }
+    .project h3{
+        height: 12%;
+        line-height: 80px;
+        font-size: 1.5rem;
+    }
+    .project img{
+        height: 41%;
+    }
+    .project span {
+        font-size: 1.15rem;
+    }
+    .project p{
+        font-size: 17px;
+        line-height: 30px;
+        letter-spacing: 1px;
+    }
+    .project a{
+        padding: 12px 25px 12px 12px;
+        margin: 10px 20px;
+        border-radius: 7px;
+        letter-spacing: 2.5px;
+        font-size: 1.15rem;
+    }
+/* ---------------Services Section--------------- */
+    .services h1{
+        font-size: 4.25rem;
+        padding: 3rem 0;
+    }
+    .web-development{
+        padding: 2rem 5.5rem 4rem;
+        gap: 3.5rem;
+    }
+    .service{
+        height: 220px;
+        border-radius: 6px;
+        box-shadow: -10px 0 20px rgba(0,0,0,0.2);
+        padding: 2rem;
+    }
+    .service h3{
+        letter-spacing: 2px;
+        font-size: 1.75rem;
+    }
+    .service p{
+        font-size: 1.25rem;
+    }
+    .service a{
+        font-size: 16px;
+        letter-spacing: 4px;
+        padding: 11px 35px;
+        transition: all .4s ease-in;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+        border-radius: 6px;
+    }
+/* ----------------Foooter--------------- */
+    footer{
+        height: 110px;
+        padding: 0 3.75rem;
+    }
+    .footer-logo img{
+        height: 45px;
+        width: 45px;
+    }
+    .footer-logo h3{
+        font-size: 1.5rem;
+    }
+    .footer-logo p{
+        font-size: 1.15rem;
+    }
+    .social-icon a{
+        padding: 16px 10px;
+        margin-right: 5px;
+    }
+    .social-icon i{
+        font-size: 1.5rem;
+        line-height: 1.5rem;
+    }
+      }
+
+/* ---------------Large Devices------------ */
+@media (min-width: 1600px) and (max-width: 1919px) {
+    .topbar{
+        height: 120px;
+        padding: 0 2.5rem;
+    }
+    .logo h1{
+        font-size: 1.75rem;
+    }
+    .topbar-items ul {
+        gap: 4rem;
+    }
+    .topbar-items ul li{
+        font-size: 1.15rem;
+    }
+    .login-btn button{
+        font-size: 1.15rem;
+        padding: 0.75rem 2rem;
+    }
+    /* -----------Banner---------- */
+    .banner{
+        gap: 2.5rem;
+        padding: 10rem 1rem 1rem;
+    }
+    .personal-details h1{
+        margin-top: 2.75rem;
+        font-size: 3.25rem;
+    }
+    .personal-details span{
+        font-size: 3.75rem;
+    }
+    .personal-details h3{
+        font-size: 1.5rem;
+    }
+    .personal-details p {
+        line-height: 1.75rem;
+        font-size: 15px;
+        letter-spacing: normal;
+    }
+/* -----------------Project Card------------------ */
+    .project-cards{
+        padding: 1rem 0 4rem;
+    }
+    .project-cards h1{
+        font-size: 4rem;
+        margin: 4rem 0;
+    }
+    .project{
+        height: 600px;
+        width: 27%;
+        border-radius: 15px;
+    }
+    .project h3{
+        height: 11%;
+        line-height: 70px;
+        font-size: 1.25rem;
+    }
+    .project img{
+        height: 40%;
+    }
+    .project span {
+        font-size: 1rem;
+        letter-spacing: 1px;
+    }
+    .project p{
+        font-size: 15px;
+        line-height: 30px;
+        letter-spacing: normal;
+    }
+    .project a{
+        padding: 11px 23px 11px 11px;
+        margin: 10px 20px;
+        border-radius: 6px;
+        letter-spacing: 2.5px;
+        font-size: 1rem;
+    }
+/* ---------------Services Section--------------- */
+    .services h1{
+        font-size: 4rem;
+        padding: 2.75rem 0;
+    }
+    .web-development{
+        padding: 2rem 5rem 4rem;
+        gap: 3.5rem;
+    }
+    .service{
+        height: 200px;
+        border-radius: 6px;
+        box-shadow: -10px 0 20px rgba(0,0,0,0.2);
+        padding: 1.5rem;
+    }
+    .service h3{
+        font-size: 1.5rem;
+        letter-spacing: 1.5px;
+    }
+    .service p{
+        font-size: 1.15rem;
+        letter-spacing: normal;
+    }
+    .service a{
+        font-size: 15px;
+        letter-spacing: 4px;
+        padding: 10px 30px;
+    }
+/* ----------------Foooter--------------- */
+    footer{
+        height: 100px;
+        padding: 0 3.5rem;
+    }
+    .footer-logo img{
+        height: 42px;
+        width: 42px;
+    }
+    .footer-logo h3{
+        font-size: 1.25rem;
+    }
+    .footer-logo p{
+        font-size: 1rem;
+    }
+    .social-icon a{
+        padding: 14px 10px;
+        margin-right: 5px;
+    }
+    .social-icon i{
+        font-size: 1.25rem;
+        line-height: 1.5rem;
+    }
+  }
+
+@media (min-width: 1440px) and (max-width: 1599px){
+    .topbar{
+        height: 110px;
+        padding: 0 2.25rem;
+    }
+    .logo h1{
+        font-size: 1.5rem;
+    }
+    .topbar-items ul {
+        gap: 3.5rem;
+    }
+    .topbar-items ul li{
+        font-size: 1rem;
+    }
+    .login-btn button{
+        font-size: 1rem;
+        padding: 0.75rem 2rem;
+    }
+    /* -----------Banner---------- */
+    .banner{
+        gap: 2.5rem;
+        padding: 9rem 1rem 1rem;
+    }
+    .personal-details h1{
+        margin-top: 2.5rem;
+        font-size: 3rem;
+    }
+    .personal-details span{
+        font-size: 3.5rem;
+    }
+    .personal-details h3{
+        font-size: 1.25rem;
+    }
+    .personal-details p {
+        line-height: 1.5rem;
+        font-size: 14px;
+        letter-spacing: normal;
+    }
+/* -----------------Project Card------------------ */
+    .project-cards{
+        padding: 1rem 0 4rem;
+    }
+    .project-cards h1{
+        font-size: 3.5rem;
+        margin: 4rem 0;
+    }
+    .project{
+        height: 570px;
+        width: 27%;
+        border-radius: 15px;
+    }
+    .project h3{
+        height: 10%;
+        line-height: 60px;
+        font-size: 1.15rem;
+    }
+    .project img{
+        height: 40%;
+    }
+    .project span {
+        font-size: 0.875rem;
+        letter-spacing: 1px;
+    }
+    .project p{
+        font-size: 14px;
+        line-height: 28px;
+        letter-spacing: normal;
+    }
+    .project a{
+        padding: 10px 23px 10px 10px;
+        margin: 10px 20px;
+        border-radius: 6px;
+        letter-spacing: 2.5px;
+        font-size: 0.875rem;
+    }
+/* ---------------Services Section--------------- */
+    .services h1{
+        font-size: 3.5rem;
+        padding: 2.5rem 0;
+    }
+    .web-development{
+        padding: 2rem 4rem 4rem;
+        gap: 3.25rem;
+    }
+    .service{
+        height: 180px;
+        border-radius: 6px;
+        box-shadow: -10px 0 20px rgba(0,0,0,0.2);
+        padding: 1.25rem;
+    }
+    .service h3{
+        font-size: 1.25rem;
+        letter-spacing: 1.5px;
+    }
+    .service p{
+        font-size: 1rem;
+        letter-spacing: normal;
+    }
+    .service a{
+        font-size: 14px;
+        letter-spacing: 4px;
+        padding: 8px 25px;
+    }
+/* ----------------Foooter--------------- */
+    footer{
+        height: 100px;
+        padding: 0 3.25rem;
+    }
+    .footer-logo img{
+        height: 40px;
+        width: 40px;
+    }
+    .footer-logo h3{
+        font-size: 1.15rem;
+    }
+    .footer-logo p{
+        font-size: 0.875rem;
+    }
+    .social-icon a{
+        padding: 12px 8px;
+        margin-right: 5px;
+    }
+    .social-icon i{
+        font-size: 1.15rem;
+        line-height: 1.25rem;
+    }
+}
+
+@media (min-width: 1366px) and (max-width: 1439px){
+    .topbar{
+        height: 100px;
+        padding: 0 2.15rem;
+    }
+    .logo h1{
+        font-size: 1.25rem;
+    }
+    .topbar-items ul {
+        gap: 3rem;
+    }
+    .topbar-items ul li{
+        font-size: 0.875rem;
+    }
+    .login-btn button{
+        font-size: 0.875rem;
+        padding: 0.75rem 2rem;
+        letter-spacing: 1px;
+    }
+    /* -----------Banner---------- */
+    .banner{
+        gap: 2.5rem;
+        padding: 8rem 1rem 1rem;
+    }
+    .personal-details{
+        margin-top: 3rem;
+    }
+    .personal-details h1{
+        margin-top: 2.25rem;
+        font-size: 3.25rem;
+        margin-bottom: 4rem;
+    }
+    .personal-details span{
+        font-size: 4rem;
+    }
+    .personal-details h3{
+        font-size: 1.15rem;
+    }
+    .personal-details p {
+        line-height: 1.5rem;
+        font-size: 16px;
+        letter-spacing: normal;
+    }
+/* -----------------Project Card------------------ */
+    .project-cards{
+        padding: 1rem 0 4rem;
+    }
+    .project-cards h1{
+        font-size: 3.25rem;
+        margin: 3.5rem 0;
+    }
+    .project{
+        height: 550px;
+        width: 27%;
+        border-radius: 15px;
+    }
+    .project h3{
+        height: 10%;
+        line-height: 60px;
+        font-size: 1.15rem;
+    }
+    .project img{
+        height: 40%;
+    }
+    .project span {
+        font-size: 0.875rem;
+        letter-spacing: 1px;
+    }
+    .project p{
+        font-size: 14px;
+        line-height: 28px;
+        letter-spacing: normal;
+    }
+    .project a{
+        padding: 10px 23px 10px 10px;
+        margin: 10px 20px;
+        border-radius: 6px;
+        letter-spacing: 2.5px;
+        font-size: 0.875rem;
+    }
+/* ---------------Services Section--------------- */
+    .services h1{
+        font-size: 3.25rem;
+        padding: 2.5rem 0;
+    }
+    .web-development{
+        padding: 2rem 3.5rem 4rem;
+        gap: 3.25rem;
+    }
+    .service{
+        height: 170px;
+        border-radius: 6px;
+        box-shadow: -10px 0 20px rgba(0,0,0,0.2);
+        padding: 1.15rem;
+    }
+    .service h3{
+        font-size: 1.15rem;
+        letter-spacing: 1.2px;
+    }
+    .service p{
+        font-size: 0.875rem;
+        letter-spacing: normal;
+    }
+    .service a{
+        font-size: 13px;
+        letter-spacing: 5px;
+        padding: 8px 22px;
+    }
+/* ----------------Foooter--------------- */
+    footer{
+        height: 100px;
+        padding: 0 3rem;
+    }
+    .footer-logo img{
+        height: 40px;
+        width: 40px;
+    }
+    .footer-logo h3{
+        font-size: 1rem;
+    }
+    .footer-logo p{
+        font-size: 0.75rem;
+    }
+    .social-icon a{
+        padding: 10px 8px;
+        margin-right: 5px;
+    }
+    .social-icon i{
+        font-size: 1rem;
+        line-height: 1rem;
+    }
+}
+
+
+/* -----------Medium Devices--------------- */
+
+@media (min-width: 1280px) and (max-width: 1365px) {
+    .topbar{
+        height: 100px;
+        padding: 0 2.15rem;
+    }
+    .logo h1{
+        font-size: 1.15rem;
+    }
+    .topbar-items ul {
+        gap: 2.5rem;
+    }
+    .topbar-items ul li{
+        font-size: 0.875rem;
+    }
+    .login-btn button{
+        font-size: 0.875rem;
+        padding: 0.75rem 2rem;
+        letter-spacing: 1px;
+    }
+    /* -----------Banner---------- */
+    .banner{
+        min-height: 80vh;
+        gap: 2.5rem;
+        padding: 8rem 1rem 1rem;
+    }
+    .personal-details{
+        margin-top: 1rem;
+    }
+    .personal-details h1{
+        margin-top: 1rem;
+        font-size: 3rem;
+        margin-bottom: 2rem;
+    }
+    .personal-details span{
+        font-size: 3.5rem;
+    }
+    .personal-details h3{
+        font-size: 1.25rem;
+    }
+    .personal-details p {
+        line-height: 1.25rem;
+        font-size: 14px;
+        letter-spacing: normal;
+    }
+/* -----------------Project Card------------------ */
+    .project-cards{
+        padding: 1rem 0 4rem;
+    }
+    .project-cards h1{
+        font-size: 3.15rem;
+        margin: 3rem 0;
+    }
+    .projects{
+        height: 100%;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        gap: 5rem;
+        padding: 0 5rem;
+        align-items: center;
+    }
+    .project{
+        height: 700px;
+        width: 100%;
+        border-radius: 15px;
+    }
+    .project h3{
+        height: 12%;
+        line-height: 80px;
+        font-size: 1.25rem;
+    }
+    .project img{
+        height: 42%;
+    }
+    .project span {
+        font-size: 1rem;
+        letter-spacing: 1px;
+    }
+    .project p{
+        font-size: 16px;
+        line-height: 28px;
+        letter-spacing: 1px;
+    }
+/* ---------------Services Section--------------- */
+    .services h1{
+        font-size: 3.15rem;
+        padding: 2.5rem 0;
+    }
+    .web-development{
+        padding: 2rem 3.5rem 4rem;
+        gap: 3rem;
+    }
+    .service{
+        height: 170px;
+        border-radius: 6px;
+        box-shadow: -10px 0 20px rgba(0,0,0,0.2);
+        padding: 1.15rem;
+    }
+    .service h3{
+        font-size: 1.15rem;
+        letter-spacing: 1.2px;
+    }
+    .service p{
+        font-size: 0.875rem;
+        letter-spacing: normal;
+    }
+    .service a{
+        font-size: 13px;
+        letter-spacing: 5px;
+        padding: 8px 22px;
+    }
+/* ----------------Foooter--------------- */
+    footer{
+        height: 100px;
+        padding: 0 3rem;
+    }
+    .footer-logo img{
+        height: 40px;
+        width: 40px;
+    }
+    .footer-logo h3{
+        font-size: 1rem;
+    }
+    .footer-logo p{
+        font-size: 0.75rem;
+    }
+    .social-icon a{
+        padding: 8px 8px 12px;
+        margin-right: 5px;
+    }
+    .social-icon i{
+        font-size: 1rem;
+        line-height: 1.25rem;
+    }
+}
+
+@media (min-width: 1024px) and (max-width: 1279px){
+    .hideOnMobile{
+        display: none;
+    }
+    .menu-btn{
+        display: block;
+    }
+
+    .full-site{
+        max-width: 100%;
+        height: 100vh;
+        margin: auto;
+    }
+    .topbar{
+        height: 100px;
+    }
+
+    /* -----------Banner---------- */
+    .banner{
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+        padding: 8rem 1rem 1rem;
+    }
+    .banner-img{
+        max-width: 100%;
+        height: 450px;
+    }
+    .banner-img img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: 0 30%;
+    }
+    .personal-details{
+        width: 100%;
+    }
+    .personal-details h1{
+        margin-top: 2rem;
+        font-size: 3.5rem;
+    }
+    .personal-details span{
+        font-size: 4rem;
+    }
+/* -----------------Project Card------------------ */
+    .project-cards{
+        padding: 1rem 0 3rem;
+    }
+    .project-cards h1{
+        font-size: 3rem;
+        margin: 3rem 0;
+    }
+    .projects{
+        height: 100%;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        gap: 3rem;
+        padding: 0 3rem;
+    }
+    .project{
+        height: 620px;
+        width: 100%;
+    }
+    .project h3{
+        text-align: center;
+        height: 11%;
+        line-height: 70px;
+        font-size: 1.25rem;
+    }
+    .project img{
+        width: 100%;
+        height: 40%;
+        object-fit: fill;
+    }
+    .project span {
+        font-size: 1rem;
+    }
+    .project p{
+        color: rgba(255,255,255,0.6);
+        padding: 0 1rem;
+        margin-bottom: 5rem;
+        font-size: 14px;
+        line-height: 24px;
+        letter-spacing: 1px;
+    }
+    .project a{
+        text-decoration: none;
+        padding: 10px 20px 10px 10px;
+        margin: 0 1rem;
+        border-radius: 5px;
+        letter-spacing: 1px;
+        color: yellow;
+        border: 2px solid yellow;
+        letter-spacing: 2px;
+        transition: .4s;
+    }
+
+/* ---------------Services Section--------------- */
+    .services h1{
+        font-size: 3rem;
+        padding: 2rem 0;
+    }
+    .web-development{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows: 1fr 1fr 1fr 1fr;
+        gap: 2rem;
+        padding: 0 1rem 3rem;
+    }
+    .service{
+        width: 100%;
+        height: 180px;
+        padding: 1rem;
+    }
+    .service h3{
+        text-decoration: underline;
+        letter-spacing: 1px;
+        font-size: 1.5rem;
+    }
+    .service p{
+        text-align: left;
+        font-size: 0.875rem;
+        line-height: 1.25rem;
+    }
+    .service a{
+        text-decoration: none;
+        color: var(--white-color);
+        border: 2px solid rgba(255, 255, 255, .5);
+        font-size: 12px;
+        letter-spacing: 3px;
+        padding: 8px 24px;
+        transition: all .4s ease-in;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+        border-radius: 5px;
+    }
+    .service a:hover{
+        background: var(--white-color);
+        color: black;
+    }
+
+    /* -------------footer------------ */
+    footer{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 1rem;
+        height: 100px;
+    }
+    .footer-logo{
+        display: flex;
+        flex-direction: column;
+    }
+    .bottom-logo img{
+        width: 40px;
+        height: 40px;
+    }
+    .footer-logo h3{
+        margin-bottom: 5px;
+        font-size: 1rem;
+    }
+    .footer-logo p{
+        transform: translateX(28px);  
+        font-size: 0.75rem;          
+    }
+    .social-icon a{
+        padding: 8px 6px;
+    }
+    .social-icon i{
+        font-size: 1.25rem;
+    }
+}
+
+@media (min-width: 900px) and (max-width: 1023px){
+    .hideOnMobile{
+        display: none;
+    }
+    .menu-btn{
+        display: block;
+    }
+
+    .topbar{
+        height: 100px;
+        padding: 0 2rem;
+    }
+    .topbar h1{
+        font-size: 1.5rem;
+    }
+
+    /* -----------Banner---------- */
+    .banner{
+        min-height: 100vh;
+        flex-direction: column;
+        gap: 2rem;
+        padding: 7.5rem 1rem 1rem;
+    }
+    .banner-img{
+        max-width: 100%;
+        height: 450px;
+    }
+    .banner-img img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: 0 30%;
+    }
+    .personal-details{
+        width: 100%;
+    }
+    .personal-details h1{
+        margin-top: 2rem;
+        font-size: 3rem;
+    }
+    .personal-details span{
+        font-size: 3.5rem;
+    }
+    .personal-details p{
+        font-size: 1rem;
+        line-height: 1.5rem;
+    }
+    .personal-details h3{
+        font-size: 1.25rem;
+    }
+/* -----------------Project Card------------------ */
+    .project-cards{
+        padding: 1rem 0 3rem;
+    }
+    .project-cards h1{
+        font-size: 3rem;
+        margin: 3rem 0;
+    }
+    .projects{
+        height: 100%;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        gap: 2.5rem;
+        padding: 0 2rem;
+    }
+    .project{
+        height: 580px;
+        width: 100%;
+    }
+    .project h3{
+        text-align: center;
+        height: 10%;
+        line-height: 60px;
+        font-size: 1.25rem;
+    }
+    .project img{
+        width: 100%;
+        height: 40%;
+        object-fit: fill;
+    }
+    .project span {
+        font-size: 0.875rem;
+    }
+    .project p{
+        color: rgba(255,255,255,0.6);
+        padding: 0 1rem;
+        margin-bottom: 5rem;
+        font-size: 14px;
+        line-height: 24px;
+        letter-spacing: 1px;
+    }
+    .project a{
+        text-decoration: none;
+        padding: 10px 20px 10px 10px;
+        margin: 0 1rem;
+        border-radius: 5px;
+    }
+
+/* ---------------Services Section--------------- */
+    .services h1{
+        font-size: 3rem;
+        padding: 2rem 0;
+    }
+    .web-development{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-rows: 1fr 1fr 1fr 1fr;
+        gap: 2rem;
+        padding: 0 1rem 3rem;
+    }
+    .service{
+        width: 100%;
+        height: 170px;
+        padding: 1rem;
+    }
+    .service h3{
+        text-decoration: underline;
+        letter-spacing: 1px;
+        font-size: 1.25rem;
+    }
+    .service p{
+        text-align: left;
+        font-size: 0.875rem;
+        line-height: 1.25rem;
+    }
+    .service a{
+        font-size: 12px;
+        letter-spacing: 3px;
+        padding: 8px 24px;
+    }
+    .service a:hover{
+        background: var(--white-color);
+        color: black;
+    }
+
+    /* -------------footer------------ */
+    footer{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 1rem;
+        height: 100px;
+    }
+    .footer-logo{
+        display: flex;
+        flex-direction: column;
+    }
+    .bottom-logo img{
+        width: 40px;
+        height: 40px;
+    }
+    .footer-logo h3{
+        margin-bottom: 5px;
+        font-size: 1rem;
+    }
+    .footer-logo p{
+        transform: translateX(28px);  
+        font-size: 0.75rem;          
+    }
+    .social-icon a{
+        padding: 8px 6px;
+    }
+    .social-icon i{
+        font-size: 1.25rem;
+    }
+}
+
+@media (min-width: 768px) and (max-width: 899px){
+    .hideOnMobile{
+        display: none;
+    }
+    .menu-btn{
+        display: block;
+    }
+
+    .topbar{
+        height: 100px;
+        padding: 0 2rem;
+    }
+    .topbar h1{
+        font-size: 1.5rem;
+    }
+
+    /* -----------Banner---------- */
+    .banner{
+        min-height: 100vh;
+        flex-direction: column;
+        gap: 2rem;
+        padding: 7.5rem 1rem 1rem;
+    }
+    .banner-img{
+        max-width: 100%;
+        height: 450px;
+    }
+    .banner-img img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: 0 30%;
+    }
+    .personal-details{
+        width: 100%;
+    }
+    .personal-details h1{
+        margin-top: 2rem;
+        font-size: 2.75rem;
+    }
+    .personal-details span{
+        font-size: 3.25rem;
+    }
+    .personal-details p{
+        font-size: 1rem;
+        line-height: 1.5rem;
+    }
+    .personal-details h3{
+        font-size: 1.25rem;
+    }
+/* -----------------Project Card------------------ */
+    .project-cards{
+        padding: 1rem 0 3rem;
+    }
+    .project-cards h1{
+        font-size: 3rem;
+        margin: 3rem 0;
+    }
+    .projects{
+        height: 100%;
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr 1fr 1fr;
+        gap: 4rem;
+        padding: 0 8rem;
+    }
+    .project{
+        height: 680px;
+        width: 100%;
+    }
+    .project h3{
+        text-align: center;
+        height: 10%;
+        line-height: 60px;
+        font-size: 1.5rem;
+    }
+    .project img{
+        width: 100%;
+        height: 42%;
+        object-fit: fill;
+    }
+    .project span {
+        font-size: 1rem;
+    }
+    .project p{
+        color: rgba(255,255,255,0.6);
+        padding: 0 1rem;
+        margin-bottom: 5rem;
+        font-size: 14px;
+        line-height: 24px;
+        letter-spacing: 1px;
+    }
+    .project a{
+        text-decoration: none;
+        padding: 10px 20px 10px 10px;
+        margin: 0 1rem;
+        border-radius: 5px;
+    }
+
+/* ---------------Services Section--------------- */
+    .services h1{
+        font-size: 3rem;
+        padding: 2rem 0;
+    }
+    .web-development{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
+        gap: 2rem;
+        padding: 0 3rem 3rem;
+    }
+    .service{
+        width: 100%;
+        height: 170px;
+        padding: 1rem;
+    }
+    .service h3{
+        text-decoration: underline;
+        letter-spacing: 1px;
+        font-size: 1.25rem;
+    }
+    .service p{
+        text-align: left;
+        font-size: 0.875rem;
+        line-height: 1.25rem;
+    }
+    .service a{
+        font-size: 12px;
+        letter-spacing: 3px;
+        padding: 8px 24px;
+    }
+    .service a:hover{
+        background: var(--white-color);
+        color: black;
+    }
+
+    /* -------------footer------------ */
+    footer{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 1rem;
+        height: 100px;
+    }
+    .footer-logo{
+        display: flex;
+        flex-direction: column;
+    }
+    .bottom-logo img{
+        width: 40px;
+        height: 40px;
+    }
+    .footer-logo h3{
+        margin-bottom: 5px;
+        font-size: 1rem;
+    }
+    .footer-logo p{
+        transform: translateX(28px);  
+        font-size: 0.75rem;          
+    }
+    .social-icon a{
+        padding: 8px 6px;
+    }
+    .social-icon i{
+        font-size: 1.25rem;
+    }
+}
+
+@media (min-width: 600px) and (max-width: 767px){
+    .hideOnMobile{
+        display: none;
+    }
+    .menu-btn{
+        display: block;
+    }
+
+    .topbar{
+        height: 100px;
+        padding: 0 2rem;
+    }
+    .topbar h1{
+        font-size: 1.5rem;
+    }
+
+    /* -----------Banner---------- */
+    .banner{
+        min-height: 100vh;
+        flex-direction: column;
+        gap: 2rem;
+        padding: 7.5rem 1rem 1rem;
+    }
+    .banner-img{
+        max-width: 100%;
+        height: 380px;
+    }
+    .banner-img img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: 0 30%;
+    }
+    .personal-details{
+        width: 100%;
+    }
+    .personal-details h1{
+        margin-top: 1rem;
+        font-size: 2.75rem;
+    }
+    .personal-details span{
+        font-size: 3rem;
+    }
+    .personal-details p{
+        font-size: 0.875rem;
+        line-height: 1.5rem;
+    }
+    .personal-details h3{
+        font-size: 1.25rem;
+    }
+/* -----------------Project Card------------------ */
+    .project-cards{
+        padding: 1rem 0 3rem;
+    }
+    .project-cards h1{
+        font-size: 3rem;
+        margin: 2rem 0;
+    }
+    .projects{
+        height: 100%;
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr 1fr 1fr;
+        gap: 4rem;
+        padding: 0 6rem;
+    }
+    .project{
+        height: 650px;
+        width: 100%;
+    }
+    .project h3{
+        text-align: center;
+        height: 10%;
+        line-height: 60px;
+        font-size: 1.5rem;
+    }
+    .project img{
+        width: 100%;
+        height: 42%;
+        object-fit: fill;
+    }
+    .project span {
+        font-size: 1rem;
+    }
+    .project p{
+        color: rgba(255,255,255,0.6);
+        padding: 0 1rem;
+        margin-bottom: 5rem;
+        font-size: 14px;
+        line-height: 24px;
+        letter-spacing: 1px;
+    }
+    .project a{
+        text-decoration: none;
+        padding: 10px 20px 10px 10px;
+        margin: 0 1rem;
+        border-radius: 5px;
+    }
+
+/* ---------------Services Section--------------- */
+    .services h1{
+        font-size: 3rem;
+        padding: 2rem 0;
+    }
+    .web-development{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr 1fr 1fr 1fr;
+        gap: 2rem;
+        padding: 0 2.5rem 3rem;
+    }
+    .service{
+        width: 100%;
+        height: 160px;
+        padding: 0.75rem;
+    }
+    .service h3{
+        text-decoration: underline;
+        letter-spacing: 1px;
+        font-size: 1.15rem;
+    }
+    .service p{
+        text-align: left;
+        font-size: 0.75rem;
+        line-height: 1.15rem;
+    }
+    .service a{
+        font-size: 12px;
+        letter-spacing: 3px;
+        padding: 8px 24px;
+    }
+    /* -------------footer------------ */
+    footer{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 1rem;
+        height: 100px;
+    }
+    .footer-logo{
+        display: flex;
+        flex-direction: column;
+    }
+    .bottom-logo img{
+        width: 40px;
+        height: 40px;
+    }
+    .footer-logo h3{
+        margin-bottom: 5px;
+        font-size: 1rem;
+    }
+    .footer-logo p{
+        transform: translateX(28px);  
+        font-size: 0.75rem;          
+    }
+    .social-icon a{
+        padding: 8px 6px;
+    }
+    .social-icon i{
+        font-size: 1.25rem;
+    }
+}
+
+@media (min-width: 414px) and (max-width: 599px){
+    .hideOnMobile{
+        display: none;
+    }
+    .menu-btn{
+        display: block;
+    }
+
+    .topbar{
+        height: 100px;
+        padding: 0 1rem;
+    }
+    .topbar h1{
+        font-size: 1.25rem;
+    }
+    .sidebar{
+        width: 100%;
+        padding: 0 4rem;
+    }
+
+    /* -----------Banner---------- */
+    .banner{
+        min-height: 100vh;
+        flex-direction: column;
+        gap: 2rem;
+        padding: 7.5rem 1rem 1rem;
+    }
+    .banner-img{
+        max-width: 100%;
+        height: 300px;
+    }
+    .banner-img img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: 0 30%;
+    }
+    .personal-details{
+        width: 100%;
+    }
+    .personal-details h1{
+        margin-top: 0.5rem;
+        font-size: 2.5rem;
+    }
+    .personal-details span{
+        font-size: 2.75rem;
+    }
+    .personal-details p{
+        font-size: 0.75rem;
+        line-height: 1.5rem;
+    }
+    .personal-details h3{
+        font-size: 1.25rem;
+        margin-right: 2px;
+    }
+/* -----------------Project Card------------------ */
+    .project-cards{
+        padding: 1rem 0 3rem;
+    }
+    .project-cards h1{
+        font-size: 2.75rem;
+        margin: 2rem 0;
+    }
+    .projects{
+        height: 100%;
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr 1fr 1fr;
+        gap: 3rem;
+        padding: 0 2rem;
+    }
+    .project{
+        height: 550px;
+        width: 100%;
+        border-radius: 12px;
+    }
+    .project h3{
+        text-align: center;
+        height: 10%;
+        line-height: 60px;
+        font-size: 1.25rem;
+    }
+    .project img{
+        width: 100%;
+        height: 40%;
+        object-fit: fill;
+    }
+    .project span {
+        font-size: 1rem;
+    }
+    .project p{
+        color: rgba(255,255,255,0.6);
+        padding: 0 1rem;
+        margin-bottom: 3rem;
+        font-size: 14px;
+        line-height: 24px;
+        letter-spacing: 1px;
+    }
+    .project a{
+        text-decoration: none;
+        padding: 10px 20px 10px 10px;
+        margin: 0 1rem;
+        border-radius: 5px;
+        font-size: 14px;
+    }
+
+/* ---------------Services Section--------------- */
+    .services h1{
+        font-size: 2.75rem;
+        padding: 2rem 0;
+    }
+    .web-development{
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(10, 1fr);
+        gap: 2rem;
+        padding: 0 2.5rem 3rem;
+    }
+    .service{
+        width: 100%;
+        height: 170px;
+        padding: 1rem;
+    }
+    .service h3{
+        text-decoration: underline;
+        letter-spacing: 1px;
+        font-size: 1.5rem;
+    }
+    .service p{
+        text-align: left;
+        font-size: 1rem;
+        line-height: 1.15rem;
+    }
+    .service a{
+        font-size: 12px;
+        letter-spacing: 8px;
+        padding: 8px 24px;
+    }
+    /* -------------footer------------ */
+    footer{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 0rem;
+        height: 100px;
+    }
+    .footer-logo{
+        display: flex;
+        flex-direction: column;
+    }
+    .bottom-logo img{
+        width: 40px;
+        height: 40px;
+    }
+    .footer-logo h3{
+        margin-bottom: 5px;
+        font-size: 1rem;
+    }
+    .footer-logo p{
+        transform: translateX(28px);  
+        font-size: 0.75rem;          
+    }
+    .social-icon a{
+        padding: 8px 6px;
+    }
+    .social-icon i{
+        font-size: 1.25rem;
+    }
+}
+
+
+@media (max-width: 412px){
+    .hideOnMobile{
+        display: none;
+    }
+    .menu-btn{
+        display: block;
+    }
+
+    .topbar{
+        height: 100px;
+        padding: 0 1rem;
+    }
+    .topbar h1{
+        font-size: 1.15rem;
+    }
+    .sidebar{
+        width: 100%;
+        padding: 0 4rem;
+    }
+
+    /* -----------Banner---------- */
+    .banner{
+        min-height: 100vh;
+        flex-direction: column;
+        gap: 2rem;
+        padding: 7.5rem 1rem 1rem;
+    }
+    .banner-img{
+        max-width: 100%;
+        height: 220px;
+    }
+    .banner-img img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: 0 30%;
+    }
+    .personal-details{
+        width: 100%;
+    }
+    .personal-details h1{
+        margin-top: 0.5rem;
+        font-size: 2rem;
+    }
+    .personal-details span{
+        font-size: 2.25rem;
+    }
+    .personal-details p{
+        font-size: 0.75rem;
+        line-height: 1.5rem;
+    }
+    .personal-details h3{
+        font-size: 1.25rem;
+        margin-right: 2px;
+    }
+/* -----------------Project Card------------------ */
+    .project-cards{
+        padding: 1rem 0 3rem;
+    }
+    .project-cards h1{
+        font-size: 2.5rem;
+        margin: 2rem 0;
+    }
+    .projects{
+        height: 100%;
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr 1fr 1fr;
+        gap: 3rem;
+        padding: 0 1rem;
+    }
+    .project{
+        height: 500px;
+        width: 100%;
+        border-radius: 12px;
+    }
+    .project h3{
+        text-align: center;
+        height: 10%;
+        line-height: 60px;
+        font-size: 1rem;
+    }
+    .project img{
+        width: 100%;
+        height: 40%;
+        object-fit: fill;
+    }
+    .project span {
+        font-size: 0.875rem;
+    }
+    .project p{
+        color: rgba(255,255,255,0.6);
+        padding: 0 1rem;
+        margin-bottom: 3rem;
+        font-size: 12px;
+        line-height: 22px;
+        letter-spacing: 1px;
+    }
+    .project a{
+        text-decoration: none;
+        padding: 10px 20px 10px 10px;
+        margin: 0 1rem;
+        border-radius: 5px;
+        font-size: 12px;
+    }
+
+/* ---------------Services Section--------------- */
+    .services h1{
+        font-size: 2.5rem;
+        padding: 2rem 0;
+    }
+    .web-development{
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(10, 1fr);
+        gap: 2rem;
+        padding: 0 1.5rem 3rem;
+    }
+    .service{
+        width: 100%;
+        height: 170px;
+        padding: 1rem;
+    }
+    .service h3{
+        text-decoration: underline;
+        letter-spacing: 1px;
+        font-size: 1.5rem;
+    }
+    .service p{
+        text-align: left;
+        font-size: 1rem;
+        line-height: 1.15rem;
+    }
+    .service a{
+        font-size: 12px;
+        letter-spacing: 8px;
+        padding: 8px 24px;
+    }
+    /* -------------footer------------ */
+    footer{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 120px;
+        padding: 0 0.25rem;
+    }
+    .footer-logo{
+        display: flex;
+        flex-direction: column;
+    }
+    .bottom-logo img{
+        width: 40px;
+        height: 40px;
+    }
+    .footer-logo h3{
+        margin-bottom: 5px;
+        font-size: 0.875rem;
+    }
+    .footer-logo p{
+        transform: translateX(5px);  
+        font-size: 0.5rem;          
+    }
+    .social-icon a{
+        padding: 8px 6px;
+    }
+    .social-icon i{
+        font-size: 1.25rem;
+    }
+}

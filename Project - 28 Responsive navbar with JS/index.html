@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <title>Responsive Navbar with JS | Asif</title>
+</head>
+<body>
+    <header>
+        <h2>Empire of Asif</h2>
+        <div class="nav">
+            <ul class="sidebar">
+                <li onclick="hideSidebar()" style="background: none; color: black; font-size: 2rem;"><i class='bx bxs-x-square'></i></li>
+                <li>Home</li>
+                <li>About</li>
+                <li>Contact</li>
+                <li>Sevices</li>
+                <li>Project</li>
+                <li>Skills</li>
+                <li>Blog</li>
+            </ul>
+            <ul class="topbar">
+                <li class="hideOnMobile">Home</li>
+                <li class="hideOnMobile">About</li>
+                <li class="hideOnMobile">Contact</li>
+                <li class="hideOnMobile">Sevices</li>
+                <li class="hideOnMobile">Project</li>
+                <li class="hideOnMobile">Skills</li>
+                <li class="hideOnMobile">Blog</li>
+                <li onclick="showSidebar()" style="background: none; color: black; font-size: 2rem;"><i class='bx bx-menu'></i></li>
+            </ul>
+        </div>
+    </header>
+
+
+    <script>
+        function showSidebar(){
+            const sideBar = document.querySelector(".sidebar")
+            sideBar.style.display = 'flex'
+        }
+        function hideSidebar(){
+            const topBar = document.querySelector(".sidebar")
+            topBar.style.display = "none";
+        }
+    </script>
+</body>
+</html>

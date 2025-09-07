@@ -1,0 +1,129 @@
+/* ====Google Fonts link==== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+ *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+ }
+ :root{
+    --fnt-color: #6e1619e2;
+    --btn-color: #540b0e;
+    --p--color: #adb5bd;
+    --price-color: #949494;
+    --text-color: #555555;
+    --card-bg: #fffcf2;
+ }
+ .food-cards{
+    max-width: 100%;
+    height: 100vh;
+    background: url(img/bg.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5rem;
+ }
+ .card{
+    width: 350px;
+    height: 550px;
+    /* position: relative; */
+    background: #fff;
+    box-shadow: 0 0 20px rgba(0, 0, 0, .5);
+    position: relative;
+ }
+ .card i {
+    position: absolute;
+    font-size: 1.25rem;
+    top: 1%;
+    left: 85%;
+    color: whitesmoke;
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    padding: 6px;
+    border-radius: 50%;
+ }
+ .card i:hover{
+   color: red;
+   border-color: red;
+ }
+ .card img {
+    width: 100%;
+    height: 50%;
+    object-fit: cover;
+ }
+ .food-details {
+    padding: 2rem;
+    font-family: 'Poppins',sans-serif;
+ }
+ .food-details h2{
+   font-size: 2rem;
+   font-family: 'Poppins',sans-serif;
+   font-weight: 300;
+   color: var(--fnt-color);
+   opacity: .9;
+ }
+  .p-1{
+    font-size: 1.5rem;
+    color: var(--price-color);
+    font-weight: 300;
+  }
+  .p-2{
+    color: var(--text-color);
+    font-style: italic;
+    font-size: .85rem;
+  }
+  .food-details button{
+    color: var(--btn-color);
+    background: none;
+    border: none;
+    outline: none;
+    border: 2px solid var(--btn-color);
+    padding: 0.85rem 2rem;
+    margin-top: 10px;
+    text-transform: uppercase;
+    font-size: 10px;
+    font-weight: bolder;
+    letter-spacing: 2px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: all .3s;
+  }
+  
+  .food-details button:hover{
+    background: var(--btn-color);
+    color: var(--card-bg);
+  }
+
+ /*====== @ Media Queries Arena ======*/
+ @media screen and (max-width: 450px){
+    .food-cards{
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 3rem;
+        margin: 2rem 0;
+    }
+     .card{
+        width: 300px;
+        height: 450px;
+     }
+     .food-details {
+        padding: 1rem;
+     }
+     .food-details h2{
+        font-size: 1.5rem;
+        font-weight: 300;
+      }
+      .p-1{
+        font-size: 1.15rem;
+      }
+      .food-details button{
+        padding: 0.75rem 1.75rem;
+        margin-top: 10px;
+      }
+    
+ }

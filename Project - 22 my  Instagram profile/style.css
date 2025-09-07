@@ -1,0 +1,124 @@
+/* @import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Poppins:wght@300;400;500;600;700;800&display=swap'); */
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Poppins:wght@300;400;500;600;700;800&family=Roboto:wght@300;400;500;700;900&display=swap');
+    *{
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+        font-family: "Roboto", sans-serif;
+    }
+    .instagram{
+        max-width: 950px;
+        height: 100vh;
+        margin: 0 auto;
+    }
+    .profile-card{
+        display: flex;
+        align-items: center;
+        gap: 5rem;
+        padding-bottom: 15rem;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+        padding-left: 4rem;
+    }
+    .profile{
+
+    }
+    
+    .profile img{
+        width: 170px;
+        height: 170px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 2px solid rgba(0, 0, 0, 0.5);
+        margin-top: 3rem;
+    }
+    .card{
+        display: flex;
+        flex-direction: column;
+        gap: 2rem;
+    }
+    .line-1{
+        display: flex;
+        gap: 0.5rem;
+        align-items: center;
+        cursor: pointer;
+    }
+    .line-1 h3{
+        font-weight: 400;
+    }
+    .line-1 .btn{
+        font-size: 13px;
+        background: rgb(234, 234, 234);
+        padding: 8px 16px;
+        border-radius: 5px;
+        font-weight: 500;
+    }
+    .btn:hover{
+        background: rgb(217, 217, 217);
+    }
+    .line-1 i{
+        font-size: 25px;
+    }
+    .line-2{
+        display: flex;
+        gap: 2rem;
+    }
+    .line-3 h4{
+        font-weight: 500;
+        font-size: 0.875rem;
+    }
+    .line-3 p{
+        margin-top: 5px;
+        font-size: 14px;
+    }
+    .menu{
+        height: 50px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 2rem;
+    } 
+    .item{
+        display: flex;
+        align-items: center;
+        font-weight: 400;
+    }
+    .item i {
+        font-size: 13px;
+        margin-right: 5px;
+    }
+    .item span{
+        font-size: 13px;
+        letter-spacing: 1px;
+    }
+    .image-grid{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 0.25rem;
+    }
+    .box{
+        height: 307px;
+        width: 100%;
+        cursor: pointer;
+    }
+    .box img{
+        height: 307px;
+        width: 100%;
+        object-fit: cover;
+    }
+
+    .menu-2 ul{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 1rem;
+    }
+    .menu-2 ul li{
+        list-style: none;
+        font-size: 13px;
+        padding: 3rem 0;
+        font-weight: 400;
+        cursor: pointer;
+    }
+    .menu-2 ul li:hover{
+        text-decoration: underline;
+    }

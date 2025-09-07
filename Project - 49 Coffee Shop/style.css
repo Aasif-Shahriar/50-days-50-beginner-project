@@ -1,0 +1,387 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Varela+Round&display=swap');
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Noto Sans", sans-serif;
+}
+.landing-page{
+   background-image: url("assets/photo-1.avif");
+   height: 100%;
+   width: 100%;
+   position: absolute;
+   background-position: center;
+   background-repeat: no-repeat;
+   background-size: cover;
+}
+.nav-bar{
+    height: 100px;
+    width: 85%;
+    background: rgba(0,0,0,0.5);
+    position: fixed;
+    left: 7.5%;
+    margin-top: 3.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2rem;
+    color: white;
+    border-radius: 8px;
+    z-index: 999;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.logo i{
+    font-size: 3rem;
+}
+.logo h2{
+    font-size: 2rem;
+}
+.nav-item{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+.nav-item a{
+    text-decoration: none;
+    color: white;
+    font-size: 1.25rem;
+}
+.nav-item .active{
+    color: #dda15e;
+}
+.nav-item a:hover{
+    color: #dda15e;
+    transition: all .4s;
+}
+.btn{
+    border: 2px solid white;
+    padding: 10px 20px;
+    border-radius: 30px;
+    transition: .5s;
+}
+.btn:hover{
+    background: white;
+    color: #dda15e;
+}
+.card{
+    height: 350px;
+    width: 250px;
+    background: rgba(0,0,0,0.7);
+    position: absolute;
+    top: 55%;
+    left: 50%;
+    transform: translate(-50%,-50%) rotate(45deg);
+    border-radius: 12px;
+}
+.card-info{
+    position: absolute;
+    top: 38%;
+    left: 36%;
+    color: white;
+    text-align: center;
+}
+.card-info i{
+    color: #dda15e;
+    font-weight: 400;
+    letter-spacing: 2px;
+}
+.card-info h1{
+    font-size: 5rem;
+}
+.card-info p{
+    font-size: 1.5rem;
+    font-weight: 300;
+    letter-spacing: 1px;
+}
+
+.card-info button{
+    background: none;
+    border: none;
+    color: white;
+    margin: 3rem 0;
+    font-size: 1.15rem;
+    font-weight: 600;
+    padding-left: 2rem;
+    cursor: pointer;
+}
+.btn-order .story{
+    padding: 10px 20px;
+    border-radius: 30px;
+}
+.btn-order .story:hover{
+    background: white;
+    color: #BC6C24;
+    transition: .4s;
+}
+.btn-order .menu{
+    background: #BC6C24;
+    padding: 10px 20px;
+    border-radius: 30px;
+    margin-left: 2rem;
+}
+.btn-order .menu:hover{
+    background: #dda15e;
+    transition: .4s;
+}
+.emtyDiv{
+    height: 100vh;
+    width: 100%;
+    background: white;
+}
+.second-page{
+    height: 90vh;
+    width: 100%;
+    background: #583101;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5rem;
+}
+.second-card{
+    height: 620px;
+    width: 600px;
+    border-radius: 15px;
+    overflow: hidden;
+    position: relative;
+}
+.second-card video{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+.second-card::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.35), rgba(188, 108, 37, 1));
+    z-index: 2;
+  }
+  .card-content {
+    position: absolute;
+    z-index: 3;
+    bottom: 20px;
+    left: 20px;
+    color: white;
+  }
+
+.card-content h2{
+    font-size: 2rem;
+}
+.second-info{
+    height: 620px;
+    width: 600px;
+    color: white;
+}
+.second-info .p1{
+    font-style: italic;
+    margin-top: 100px;
+    font-weight: 100;
+}
+.second-info h1{
+    font-size: 3rem;
+}
+.second-info .p{
+    font-size: 1.25rem;
+    font-weight: 300;
+    margin-top: 1rem;
+}
+.second-info .btn-info{
+    background: none;
+    border: none;
+    color: white;
+    font-size: 1rem;
+    margin-top: 2rem;
+    font-weight: 600;
+    border: 2px solid white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+.second-info .btn-info:hover{
+    background: white;
+    color: #BC6C24;
+    transition: .4s;
+}
+
+.third-page{
+    height: 100vh;
+    width: 100%;
+    background: #dda15e;
+}
+
+.tp-heading p{
+   text-align: center;
+   font-style: italic;
+   padding-top: 7rem;
+   color: white;
+} 
+.tp-heading h1{
+    text-align: center;
+    font-size: 3rem;
+    color: white;
+}
+.tp-cards{
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    padding-top: 3rem;
+}
+.tp-card{
+    height: 500px;
+    width: 350px;
+    border-radius: 15px;
+    overflow: hidden;
+    position: relative;
+    cursor: pointer;
+}
+.tp-card:hover{
+    transform: scale(1.1);
+    transition: .5s ease-out;
+}
+.tp-card img{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+.tp-card img:hover{
+    transform: scale(1.1);
+}
+
+.tp-card::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.35), rgba(188, 108, 37, 1));
+    z-index: 2;
+  }
+  .card-content {
+    position: absolute;
+    z-index: 3;
+    bottom: 20px;
+    left: 20px;
+    color: white;
+  }
+  .card-content .tp-card-text{
+    font-size: 1.5rem;
+    font-weight: 200;
+  }
+  .name-role {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+  .name-role p{
+    background: #BC6C24;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-style: italic;
+  }
+
+  .fp-page{
+    background: url("assets/photo-2.avif");
+    position: absolute;
+    height: 100vh;
+    width: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+  }
+  .fp-menu{
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 100px;
+  }
+  .menu-card{
+    width: 650px;
+    height: 750px;
+    background: rgba(0,0,0,0.7);
+    border-radius: 30px;
+    color: white;
+    padding: 2rem;
+  }
+  .menu-card-head{
+    text-align: center;
+    padding-top: 1rem;
+  }
+  .menu-card-head p{
+    font-style: italic;
+  }
+  .item-price{
+    padding: 1rem 0;
+    border-bottom: 1px solid rgba(255,255,255,0.4);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .item-price .price{
+    font-weight: 600;
+    color: #dda15e;
+    font-size: 1.15rem;
+  }
+  .menu-item{
+    padding-top: 1rem;
+  }
+ .menu-item .coffee-type{
+    color: rgba(255,255,255,0.4);
+ }
+ .discount-price{
+    font-weight: 600;
+    color: #fff;
+    font-size: 1.15rem;
+    text-decoration: line-through;
+ }
+ .item span{
+    font-size: 13px;
+    font-weight: 500;
+    background: #BC6C24;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin-left: 10px;
+ }
+
+ .testimonials{
+    height: 100vh;
+    width: 100%;
+    background: #583101;
+    display: flex;
+    padding: 5rem 0;
+ }
+ .left-testimonials{
+    width: 50%;
+    height: 100%;
+    border-right: 3px solid white;
+ }
+ .right-testimonials{
+    width: 50%;
+    height: 100%;
+    border-left: 3px solid white;
+ }
+ .common-div{
+    width: 400px;
+    height: 300px;
+    background: white;
+    border-radius: 8px;
+ }
+
+
